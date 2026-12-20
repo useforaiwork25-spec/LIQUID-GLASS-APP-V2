@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <item component="ComponentInfo{com.liquid.glass/com.liquid.glass.MainActivity}" drawable="ic_launcher_foreground" />
+    <iconback img1="glass_back" />
+    <iconupon img1="glass_upon" />
+    <scale factor="0.72" />
 </resources>
