@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft Outer Glass Card -->
+    <path
+        android:fillColor="#40FFFFFF"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M34,26 L74,26 C79,26 82,29 82,34 L82,74 C82,79 79,82 74,82 L34,82 C29,82 26,79 26,74 L26,34 C26,29 29,26 34,26 Z" />
+
+    <!-- Inner Liquid Shine Reflection -->
+    <path
+        android:fillColor="#55FFFFFF"
+        android:pathData="M35,28 L73,28 C77,28 80,31 80,35 L80,50 C64,58 44,58 28,50 L28,35 C28,31 31,28 35,28 Z" />
+
+    <!-- Center Glass Diamond Drop -->
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M54,39 L67,54 L54,69 L41,54 Z" />
+
+    <!-- Highlight Dot -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M42,36 A3,3 0 1,1 42,36.1 Z" />
+</vector>
