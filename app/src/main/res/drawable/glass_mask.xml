@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shape xmlns:android="http://schemas.android.com/apk/res/android"
-    android:shape="rectangle">
-    <corners android:radius="24dp" />
-    <solid android:color="#FFFFFF" />
-</shape>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Slim padding for inner icon (so it is just slightly smaller than outer circle) -->
+    <item
+        android:top="3.5dp"
+        android:bottom="3.5dp"
+        android:left="3.5dp"
+        android:right="3.5dp">
+        <shape android:shape="oval">
+            <!-- 100% solid white mask to cleanly cut into a circle without darkening -->
+            <solid android:color="#FFFFFFFF" />
+        </shape>
+    </item>
+</layer-list>
