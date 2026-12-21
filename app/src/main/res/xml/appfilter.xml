@@ -2,5 +2,5 @@
 <resources>
     <iconback img1="glass_back" />
     <iconupon img1="glass_upon" />
-    <scale factor="0.72" />
+    <scale factor="0.64" />
 </resources>
