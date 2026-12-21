@@ -1,13 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- Icons ke upar milky frosted layer (colors soft karne ke liye) -->
-    <item>
-        <shape android:shape="rectangle">
-            <corners android:radius="24dp" />
-            <solid android:color="#40FFFFFF" />
-        </shape>
-    </item>
-    <!-- Crisp frosted glass border -->
+    <!-- Super delicate outer liquid glass rim -->
     <item>
         <shape android:shape="rectangle">
             <corners android:radius="24dp" />
@@ -17,18 +10,32 @@
             <solid android:color="@android:color/transparent" />
         </shape>
     </item>
-    <!-- Soft top light reflection -->
+    <!-- Subtle top-left glass specular highlight -->
     <item
-        android:bottom="44dp"
-        android:left="3dp"
-        android:right="3dp"
-        android:top="2dp">
+        android:bottom="36dp"
+        android:left="2dp"
+        android:right="2dp"
+        android:top="1dp">
         <shape android:shape="rectangle">
-            <corners android:radius="20dp" />
+            <corners android:radius="22dp" />
             <gradient
                 android:angle="270"
-                android:startColor="#55FFFFFF"
+                android:startColor="#35FFFFFF"
                 android:endColor="#00FFFFFF" />
+        </shape>
+    </item>
+    <!-- Soft inner glass edge glow -->
+    <item
+        android:bottom="1dp"
+        android:left="1dp"
+        android:right="1dp"
+        android:top="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="23dp" />
+            <stroke
+                android:width="0.8dp"
+                android:color="#40FFFFFF" />
+            <solid android:color="@android:color/transparent" />
         </shape>
     </item>
 </layer-list>
