@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- Sharp outer crystal rim -->
+    <!-- Crystal glass rim border -->
     <item>
         <shape android:shape="oval">
             <solid android:color="@android:color/transparent" />
@@ -10,7 +10,7 @@
         </shape>
     </item>
 
-    <!-- Top liquid glass reflection arc -->
+    <!-- Top-left curved specular liquid shine -->
     <item
         android:bottom="44dp"
         android:left="8dp"
@@ -26,7 +26,7 @@
         </shape>
     </item>
 
-    <!-- Bottom subtle caustic highlight -->
+    <!-- Bottom caustic reflection edge -->
     <item
         android:bottom="3dp"
         android:left="18dp"
