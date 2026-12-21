@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <iconback img1="glass_back" />
+    <iconmask img1="glass_mask" />
     <iconupon img1="glass_upon" />
-    <scale factor="0.68" />
+    <scale factor="0.66" />
 </resources>
