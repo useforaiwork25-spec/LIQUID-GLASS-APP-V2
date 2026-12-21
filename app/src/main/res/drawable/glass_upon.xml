@@ -1,54 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- Top-Left Liquid Specular Reflection Arc -->
+    <!-- Bahut halka top gloss reflection (icons ko dhundhla nahi karega) -->
     <item
-        android:bottom="28dp"
-        android:left="2dp"
-        android:right="2dp"
+        android:bottom="44dp"
+        android:left="3dp"
+        android:right="3dp"
         android:top="2dp">
         <shape android:shape="rectangle">
             <corners
-                android:topLeftRadius="24dp"
-                android:topRightRadius="24dp"
-                android:bottomLeftRadius="14dp"
-                android:bottomRightRadius="14dp" />
+                android:topLeftRadius="22dp"
+                android:topRightRadius="22dp"
+                android:bottomLeftRadius="6dp"
+                android:bottomRightRadius="6dp" />
             <gradient
                 android:angle="270"
-                android:startColor="#59FFFFFF"
-                android:centerColor="#22FFFFFF"
+                android:startColor="#24FFFFFF"
                 android:endColor="#00FFFFFF"
                 android:type="linear" />
         </shape>
     </item>
 
-    <!-- Bottom-Right Liquid Caustic Rim Highlight -->
-    <item
-        android:bottom="3dp"
-        android:left="12dp"
-        android:right="3dp"
-        android:top="45dp">
-        <shape android:shape="rectangle">
-            <corners
-                android:topLeftRadius="12dp"
-                android:topRightRadius="12dp"
-                android:bottomLeftRadius="20dp"
-                android:bottomRightRadius="23dp" />
-            <gradient
-                android:angle="45"
-                android:startColor="#00FFFFFF"
-                android:endColor="#33FFFFFF"
-                android:type="linear" />
-        </shape>
-    </item>
-
-    <!-- Outer Liquid Glass Rim Polish -->
+    <!-- Crisp thin outer rim highlight -->
     <item>
         <shape android:shape="rectangle">
-            <corners android:radius="25dp" />
+            <corners android:radius="24dp" />
             <solid android:color="@android:color/transparent" />
             <stroke
-                android:width="1.2dp"
-                android:color="#59FFFFFF" />
+                android:width="1dp"
+                android:color="#38FFFFFF" />
         </shape>
     </item>
 </layer-list>
