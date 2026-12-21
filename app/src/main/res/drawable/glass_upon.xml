@@ -1,41 +1,50 @@
 <?xml version="1.0" encoding="utf-8"?>
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- Super delicate outer liquid glass rim -->
+    <!-- Crisp diagonal glass rim border -->
     <item>
         <shape android:shape="rectangle">
-            <corners android:radius="24dp" />
+            <corners android:radius="25dp" />
+            <solid android:color="@android:color/transparent" />
             <stroke
                 android:width="1.2dp"
-                android:color="#B3FFFFFF" />
-            <solid android:color="@android:color/transparent" />
+                android:color="#66FFFFFF" />
         </shape>
     </item>
-    <!-- Subtle top-left glass specular highlight -->
+
+    <!-- Top-left liquid glass reflection -->
     <item
-        android:bottom="36dp"
+        android:bottom="30dp"
         android:left="2dp"
         android:right="2dp"
-        android:top="1dp">
+        android:top="2dp">
         <shape android:shape="rectangle">
-            <corners android:radius="22dp" />
+            <corners
+                android:topLeftRadius="23dp"
+                android:topRightRadius="23dp"
+                android:bottomLeftRadius="12dp"
+                android:bottomRightRadius="12dp" />
             <gradient
                 android:angle="270"
-                android:startColor="#35FFFFFF"
-                android:endColor="#00FFFFFF" />
+                android:startColor="#4DFFFFFF"
+                android:centerColor="#14FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:type="linear" />
         </shape>
     </item>
-    <!-- Soft inner glass edge glow -->
+
+    <!-- Soft bottom edge caustic glow -->
     <item
-        android:bottom="1dp"
-        android:left="1dp"
-        android:right="1dp"
-        android:top="1dp">
+        android:bottom="2dp"
+        android:left="10dp"
+        android:right="10dp"
+        android:top="54dp">
         <shape android:shape="rectangle">
-            <corners android:radius="23dp" />
-            <stroke
-                android:width="0.8dp"
-                android:color="#40FFFFFF" />
-            <solid android:color="@android:color/transparent" />
+            <corners android:radius="14dp" />
+            <gradient
+                android:angle="90"
+                android:startColor="#26FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:type="linear" />
         </shape>
     </item>
 </layer-list>
