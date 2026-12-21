@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- Subtle outer shadow for floating glass look -->
+    <!-- Subtle outer shadow -->
     <item>
         <shape android:shape="oval">
             <solid android:color="#1A000000" />
         </shape>
     </item>
 
-    <!-- Ultra-transparent clear crystal circle -->
+    <!-- Translucent crystal clear glass base -->
     <item
         android:bottom="1.5dp"
         android:left="1dp"
